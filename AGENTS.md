@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Keep the Easter egg memory game isolated in its own modal and use an XState machine for match timing and input locking, so rapid interactions cannot corrupt a round.
+- Keep page-wide animated backgrounds isolated in their own components so canvas state and event lifecycles do not leak into route UI.

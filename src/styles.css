@@ -202,6 +202,14 @@
   --game-overlay: oklch(0.08 0.015 250 / 68%);
   --game-surface: oklch(0.2 0.02 250 / 88%);
   --game-matched: color-mix(in oklab, var(--accent) 12%, var(--glass));
+  --ascii-dot: color-mix(in oklab, var(--foreground) 18%, transparent);
+  --ascii-ink: color-mix(in oklab, var(--foreground) 58%, transparent);
+  --ascii-scanner: color-mix(in oklab, oklch(0.68 0.13 166) 20%, var(--foreground));
+}
+
+.interactive-ascii-canvas {
+  -webkit-mask-image: radial-gradient(ellipse at center, transparent 0%, transparent 24%, black 68%, black 82%, transparent 100%);
+  mask-image: radial-gradient(ellipse at center, transparent 0%, transparent 24%, black 68%, black 82%, transparent 100%);
 }
 
 .memory-overlay { background: var(--game-overlay); backdrop-filter: blur(12px); }
